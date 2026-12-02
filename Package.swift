@@ -4,8 +4,8 @@ import PackageDescription
 // Update binaryURL and binaryChecksum when cutting a new release.
 // The xcframework zip is attached to the GitHub Release for each version tag.
 let binaryURL =
-    "https://github.com/vable-ai/vable-swift/releases/download/0.0.14/VableAI.xcframework.zip"
-let binaryChecksum = "41513fdad4a70ab1bd9119fb562e515b95e8c37aaeaacf30091d9bed64bd1bad"
+    "https://github.com/vable-ai/vable-swift/releases/download/0.0.15/VableAI.xcframework.zip"
+let binaryChecksum = "1f514d28bba6a9fb2f7fd60cddbce9c8debec8c1a12e20d6bc0e70050d5ead91"
 
 let package = Package(
     name: "VableAI",
